@@ -1,0 +1,18 @@
+{
+  "name": "nsh-archive-explorer-example",
+  "id": "dev.nsh.archive.example.explorer",
+  "version": "1.0.0",
+  "build": 1,
+  "capabilities": {
+    "windows": true,
+    "fs": {
+      "read": ["${dataDir}", "${pluginDir}/demo-archive"],
+      "write": ["${dataDir}", "${pluginDir}/demo-archive"]
+    }
+  },
+  "dependencies": {
+    "nsh-archive": {
+      "path": "../.."
+    }
+  }
+}
