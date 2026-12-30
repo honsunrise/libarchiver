@@ -4,12 +4,11 @@ resolver = "3"
 
 [package]
 name = "libarchiver"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
-rust-version = "1.97"
+rust-version = "1.101"
 license = "Apache-2.0"
 description = "Hardened pure-Rust multi-format archive (ZIP, TAR+gz/zst/bz2/xz, 7z) and age encryption engine with Zip Slip and decompression bomb defense"
-homepage = "https://github.com/honsunrise/libarchiver"
 repository = "https://github.com/honsunrise/libarchiver"
 keywords = ["archive", "zip", "tar", "7z", "age"]
 categories = ["compression", "cryptography"]
@@ -40,7 +39,7 @@ lzma-rust2 = { version = "0.27", default-features = false, features = [
   "optimization",
   "xz",
 ] }
-nsh-core = { version = "0.11.1", default-features = false, optional = true }
+nsh-core = { version = "0.12.0", default-features = false, optional = true }
 serde = { version = "1", features = ["derive"] }
 sevenz-rust2 = { version = "0.30", default-features = false, features = [
   "aes256",
